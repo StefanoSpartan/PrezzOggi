@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confronto prezzi supermercati</title>
+<meta name="description" content="Confronta i prezzi della spesa tra i supermercati della tua zona, aggiornati ogni giorno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="scontrino-header">
+  <div class="scontrino-header__inner">
+    <p class="eyebrow">confronto prezzi supermercati &middot; zona Arezzo &ndash; Perugia</p>
+    <h1 id="site-title">NOME DEL SITO</h1>
+    <div class="scontrino-dashes" aria-hidden="true"></div>
+    <p class="aggiornamento-riga">
+      AGGIORNAMENTO GENERALE
+      <span id="ultimo-aggiornamento">&mdash;</span>
+    </p>
+  </div>
+</header>
+
+<div id="demo-banner" class="demo-banner" hidden>
+  Dati di esempio &mdash; non ancora collegati ai prezzi reali. La struttura è pronta, i valori qui sotto servono solo a mostrare come funzionerà il sito.
+</div>
+
+<main class="contenuto">
+
+  <section class="filtri" aria-label="Filtri di ricerca">
+    <input type="search" id="ricerca" placeholder="Cerca un prodotto, es. spaghetti, pollo, detersivo…" aria-label="Cerca prodotto">
+    <select id="filtro-categoria" aria-label="Filtra per categoria">
+      <option value="">Tutte le categorie</option>
+    </select>
+  </section>
+
+  <p id="conteggio-risultati" class="conteggio"></p>
+
+  <section id="lista-prodotti" class="lista-prodotti">
+    <!-- generato via JavaScript -->
+  </section>
+
+  <p id="nessun-risultato" class="nessun-risultato" hidden>Nessun prodotto trovato con questi filtri.</p>
+
+</main>
+
+<footer class="piede">
+  <p><strong>Nota:</strong> i prezzi sono rilevati automaticamente dai siti dei supermercati e possono contenere errori, promozioni scadute o differenze rispetto al punto vendita fisico. Ogni prezzo riporta la data dell'ultima rilevazione: verifica sempre lo scontrino in cassa. Progetto personale, senza scopo di lucro.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

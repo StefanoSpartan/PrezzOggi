@@ -1,0 +1,257 @@
+:root {
+  --bg: #f6f4ee;
+  --surface: #ffffff;
+  --ink: #22201b;
+  --muted: #8a8578;
+  --border: #ddd8c8;
+  --accent: #1f7a4d;
+  --accent-soft: #e4f1ea;
+  --stale: #a8482f;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.45;
+}
+
+/* ---------- Header a forma di scontrino ---------- */
+
+.scontrino-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 2.5rem 1rem 1.75rem;
+}
+
+.scontrino-header__inner {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin: 0 0 0.6rem;
+}
+
+#site-title {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  letter-spacing: 0.02em;
+  margin: 0 0 1.25rem;
+}
+
+.scontrino-dashes {
+  height: 0;
+  border-bottom: 2px dashed var(--border);
+  margin: 0 auto 1.25rem;
+  max-width: 480px;
+}
+
+.aggiornamento-riga {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--ink);
+  margin: 0;
+}
+
+.aggiornamento-riga #ultimo-aggiornamento {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* ---------- Banner modalità demo ---------- */
+
+.demo-banner {
+  background: #fbf0dd;
+  color: #6b4a10;
+  border-bottom: 1px solid #eddcb8;
+  text-align: center;
+  font-size: 0.85rem;
+  padding: 0.6rem 1rem;
+}
+
+/* ---------- Contenuto ---------- */
+
+.contenuto {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1.75rem 1rem 3rem;
+}
+
+.filtri {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.filtri input[type="search"] {
+  flex: 1 1 260px;
+}
+
+.filtri input,
+.filtri select {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.filtri input:focus,
+.filtri select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.conteggio {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0 0 1.25rem;
+}
+
+/* ---------- Card categoria + prodotto ---------- */
+
+.gruppo-categoria {
+  margin-bottom: 2rem;
+}
+
+.gruppo-categoria__titolo {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.4rem;
+  margin: 0 0 0.75rem;
+}
+
+.prodotto {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+  margin-bottom: 0.85rem;
+}
+
+.prodotto__intestazione {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.prodotto__nome {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.prodotto__dots {
+  flex: 1;
+  border-bottom: 2px dotted var(--border);
+  transform: translateY(-4px);
+}
+
+.prodotto__meta {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.offerte {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.offerta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.45rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.offerta--migliore {
+  background: var(--accent-soft);
+}
+
+.offerta__negozio {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.tag-migliore {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.12rem 0.4rem;
+  border-radius: 4px;
+}
+
+.offerta__dati {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+}
+
+.offerta__prezzo {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.offerta__rilevato {
+  font-size: 0.7rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.offerta__rilevato--vecchio {
+  color: var(--stale);
+}
+
+.nessun-risultato {
+  text-align: center;
+  color: var(--muted);
+  padding: 2rem 0;
+}
+
+/* ---------- Footer ---------- */
+
+.piede {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+@media (max-width: 480px) {
+  .prodotto__intestazione { flex-wrap: wrap; }
+  .prodotto__dots { display: none; }
+  .offerta { flex-wrap: wrap; }
+}

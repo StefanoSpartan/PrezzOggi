@@ -1,0 +1,153 @@
+{
+  "_leggimi": "Questo file è il catalogo dei prodotti da monitorare. Per aggiungere un prodotto, copia un blocco e modificalo: non serve toccare nessun altro file. Il campo 'fonti' contiene, per ogni supermercato, l'URL della pagina prodotto sul sito e-commerce di quella catena: finché è una stringa vuota \"\", lo script salta quella catena per quel prodotto. Man mano che verifichiamo insieme i siti, riempiamo questi URL.",
+
+  "supermercati": [
+    { "id": "esselunga", "nome": "Esselunga", "tipo": "supermercato", "ha_ecommerce": true },
+    { "id": "conad", "nome": "Conad", "tipo": "supermercato", "ha_ecommerce": true },
+    { "id": "coop", "nome": "Coop", "tipo": "supermercato", "ha_ecommerce": true },
+    { "id": "carrefour", "nome": "Carrefour", "tipo": "supermercato", "ha_ecommerce": true },
+    { "id": "pam", "nome": "Pam", "tipo": "supermercato", "ha_ecommerce": true },
+    { "id": "despar", "nome": "Despar", "tipo": "supermercato", "ha_ecommerce": false },
+    { "id": "eurospin", "nome": "Eurospin", "tipo": "discount", "ha_ecommerce": false },
+    { "id": "lidl", "nome": "Lidl", "tipo": "discount", "ha_ecommerce": false },
+    { "id": "md", "nome": "MD", "tipo": "discount", "ha_ecommerce": false }
+  ],
+
+  "prodotti": [
+    {
+      "id": "pasta-spaghetti-barilla-1kg",
+      "nome": "Spaghetti Barilla n.5",
+      "categoria": "Pasta",
+      "sottocategoria": "Pasta di semola lunga",
+      "marca": "Barilla",
+      "quantita": "1 kg",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "pasta-penne-integrali-1kg",
+      "nome": "Penne integrali",
+      "categoria": "Pasta",
+      "sottocategoria": "Pasta integrale corta",
+      "marca": "De Cecco",
+      "quantita": "500 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "pasta-uovo-tagliatelle-250g",
+      "nome": "Tagliatelle all'uovo",
+      "categoria": "Pasta",
+      "sottocategoria": "Pasta all'uovo",
+      "marca": "Rana",
+      "quantita": "250 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "sugo-passata-pomodoro-700g",
+      "nome": "Passata di pomodoro",
+      "categoria": "Sughi",
+      "sottocategoria": "Base pomodoro",
+      "marca": "Mutti",
+      "quantita": "700 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "sugo-pesto-genovese-190g",
+      "nome": "Pesto alla genovese",
+      "categoria": "Sughi",
+      "sottocategoria": "Pesto",
+      "marca": "Barilla",
+      "quantita": "190 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "carne-petto-pollo-500g",
+      "nome": "Petto di pollo",
+      "categoria": "Carne",
+      "sottocategoria": "Pollame",
+      "marca": "Amadori",
+      "quantita": "500 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "carne-macinato-manzo-500g",
+      "nome": "Macinato di manzo",
+      "categoria": "Carne",
+      "sottocategoria": "Bovino",
+      "marca": "-",
+      "quantita": "500 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "carne-salsiccia-suino-400g",
+      "nome": "Salsiccia fresca",
+      "categoria": "Carne",
+      "sottocategoria": "Suino",
+      "marca": "-",
+      "quantita": "400 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "colazione-biscotti-frollini-800g",
+      "nome": "Biscotti frollini",
+      "categoria": "Colazione",
+      "sottocategoria": "Biscotti",
+      "marca": "Mulino Bianco",
+      "quantita": "800 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "colazione-fette-biscottate-315g",
+      "nome": "Fette biscottate",
+      "categoria": "Colazione",
+      "sottocategoria": "Fette biscottate",
+      "marca": "Mulino Bianco",
+      "quantita": "315 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "colazione-caffe-macinato-250g",
+      "nome": "Caffè macinato",
+      "categoria": "Colazione",
+      "sottocategoria": "Caffè",
+      "marca": "Lavazza",
+      "quantita": "250 g",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "merendine-kinder-brioss-9pz",
+      "nome": "Brioss",
+      "categoria": "Merendine",
+      "sottocategoria": "Brioche confezionate",
+      "marca": "Kinder",
+      "quantita": "9 pz",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "merendine-plumcake-6pz",
+      "nome": "Plumcake classico",
+      "categoria": "Merendine",
+      "sottocategoria": "Plumcake",
+      "marca": "Bauli",
+      "quantita": "6 pz",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "casa-detersivo-piatti-1l",
+      "nome": "Detersivo piatti",
+      "categoria": "Casa",
+      "sottocategoria": "Detersivi",
+      "marca": "Chanteclair",
+      "quantita": "1 l",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    },
+    {
+      "id": "casa-carta-igienica-24rotoli",
+      "nome": "Carta igienica",
+      "categoria": "Casa",
+      "sottocategoria": "Carta e igiene casa",
+      "marca": "Regina",
+      "quantita": "24 rotoli",
+      "fonti": { "esselunga": "", "conad": "", "coop": "", "carrefour": "", "pam": "" }
+    }
+  ]
+}

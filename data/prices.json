@@ -1,0 +1,348 @@
+{
+  "demo": true,
+  "generato_il": "2026-08-28T05:00:00Z",
+  "prodotti": [
+    {
+      "id": "pasta-spaghetti-barilla-1kg",
+      "nome": "Spaghetti Barilla n.5",
+      "categoria": "Pasta",
+      "sottocategoria": "Pasta di semola lunga",
+      "marca": "Barilla",
+      "quantita": "1 kg",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 1.89,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Conad",
+          "prezzo": 1.75,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Coop",
+          "prezzo": 1.99,
+          "rilevato_il": "2026-08-27T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Carrefour",
+          "prezzo": 1.69,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "pasta-penne-integrali-1kg",
+      "nome": "Penne integrali",
+      "categoria": "Pasta",
+      "sottocategoria": "Pasta integrale corta",
+      "marca": "De Cecco",
+      "quantita": "500 g",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 1.35,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Conad",
+          "prezzo": 1.42,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "pasta-uovo-tagliatelle-250g",
+      "nome": "Tagliatelle all'uovo",
+      "categoria": "Pasta",
+      "sottocategoria": "Pasta all'uovo",
+      "marca": "Rana",
+      "quantita": "250 g",
+      "offerte": [
+        {
+          "supermercato": "Coop",
+          "prezzo": 2.29,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Carrefour",
+          "prezzo": 2.15,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "sugo-passata-pomodoro-700g",
+      "nome": "Passata di pomodoro",
+      "categoria": "Sughi",
+      "sottocategoria": "Base pomodoro",
+      "marca": "Mutti",
+      "quantita": "700 g",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 1.59,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Conad",
+          "prezzo": 1.65,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Coop",
+          "prezzo": 1.55,
+          "rilevato_il": "2026-08-26T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "sugo-pesto-genovese-190g",
+      "nome": "Pesto alla genovese",
+      "categoria": "Sughi",
+      "sottocategoria": "Pesto",
+      "marca": "Barilla",
+      "quantita": "190 g",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 2.09,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Carrefour",
+          "prezzo": 1.95,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "carne-petto-pollo-500g",
+      "nome": "Petto di pollo",
+      "categoria": "Carne",
+      "sottocategoria": "Pollame",
+      "marca": "Amadori",
+      "quantita": "500 g",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 4.49,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Conad",
+          "prezzo": 4.2,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Coop",
+          "prezzo": 4.6,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "carne-macinato-manzo-500g",
+      "nome": "Macinato di manzo",
+      "categoria": "Carne",
+      "sottocategoria": "Bovino",
+      "marca": "-",
+      "quantita": "500 g",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 5.9,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Carrefour",
+          "prezzo": 5.49,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "carne-salsiccia-suino-400g",
+      "nome": "Salsiccia fresca",
+      "categoria": "Carne",
+      "sottocategoria": "Suino",
+      "marca": "-",
+      "quantita": "400 g",
+      "offerte": [
+        {
+          "supermercato": "Conad",
+          "prezzo": 3.1,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "colazione-biscotti-frollini-800g",
+      "nome": "Biscotti frollini",
+      "categoria": "Colazione",
+      "sottocategoria": "Biscotti",
+      "marca": "Mulino Bianco",
+      "quantita": "800 g",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 2.99,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Coop",
+          "prezzo": 3.15,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Carrefour",
+          "prezzo": 2.89,
+          "rilevato_il": "2026-08-27T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "colazione-fette-biscottate-315g",
+      "nome": "Fette biscottate",
+      "categoria": "Colazione",
+      "sottocategoria": "Fette biscottate",
+      "marca": "Mulino Bianco",
+      "quantita": "315 g",
+      "offerte": [
+        {
+          "supermercato": "Conad",
+          "prezzo": 1.89,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "colazione-caffe-macinato-250g",
+      "nome": "Caffè macinato",
+      "categoria": "Colazione",
+      "sottocategoria": "Caffè",
+      "marca": "Lavazza",
+      "quantita": "250 g",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 3.49,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Carrefour",
+          "prezzo": 3.29,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "merendine-kinder-brioss-9pz",
+      "nome": "Brioss",
+      "categoria": "Merendine",
+      "sottocategoria": "Brioche confezionate",
+      "marca": "Kinder",
+      "quantita": "9 pz",
+      "offerte": [
+        {
+          "supermercato": "Coop",
+          "prezzo": 3.35,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Carrefour",
+          "prezzo": 3.19,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "merendine-plumcake-6pz",
+      "nome": "Plumcake classico",
+      "categoria": "Merendine",
+      "sottocategoria": "Plumcake",
+      "marca": "Bauli",
+      "quantita": "6 pz",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 2.19,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "casa-detersivo-piatti-1l",
+      "nome": "Detersivo piatti",
+      "categoria": "Casa",
+      "sottocategoria": "Detersivi",
+      "marca": "Chanteclair",
+      "quantita": "1 l",
+      "offerte": [
+        {
+          "supermercato": "Conad",
+          "prezzo": 2.75,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Coop",
+          "prezzo": 2.6,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    },
+    {
+      "id": "casa-carta-igienica-24rotoli",
+      "nome": "Carta igienica",
+      "categoria": "Casa",
+      "sottocategoria": "Carta e igiene casa",
+      "marca": "Regina",
+      "quantita": "24 rotoli",
+      "offerte": [
+        {
+          "supermercato": "Esselunga",
+          "prezzo": 8.9,
+          "rilevato_il": "2026-08-28T05:00:00Z",
+          "fonte": "demo"
+        },
+        {
+          "supermercato": "Carrefour",
+          "prezzo": 8.49,
+          "rilevato_il": "2026-08-25T05:00:00Z",
+          "fonte": "demo"
+        }
+      ]
+    }
+  ]
+}
